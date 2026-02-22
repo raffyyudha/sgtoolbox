@@ -1,0 +1,1 @@
+﻿lib/tools.ts(1,286): error TS2305: Module '"lucide-react"' has no exported member 'Tool'.

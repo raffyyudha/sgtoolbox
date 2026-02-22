@@ -1,0 +1,10 @@
+﻿917859 - C:\Users\wcast\Downloads\sgtoolbox\lib\business-tech\tools.ts
+666829 - C:\Users\wcast\Downloads\sgtoolbox\lib\cleaning\tools.ts
+460746 - C:\Users\wcast\Downloads\sgtoolbox\lib\education-hobby\tools.ts
+270829 - C:\Users\wcast\Downloads\sgtoolbox\lib\environmental-pet\tools.ts
+673654 - C:\Users\wcast\Downloads\sgtoolbox\lib\events-tourism\tools.ts
+632636 - C:\Users\wcast\Downloads\sgtoolbox\lib\lifestyle-wellness\tools.ts
+784226 - C:\Users\wcast\Downloads\sgtoolbox\lib\logistics-auto\tools.ts
+1218241 - C:\Users\wcast\Downloads\sgtoolbox\lib\maritime-specialized\tools.ts
+259481 - C:\Users\wcast\Downloads\sgtoolbox\lib\micro-utility\tools.ts
+592929 - C:\Users\wcast\Downloads\sgtoolbox\lib\property-physical\tools.ts
